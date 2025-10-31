@@ -1,0 +1,7 @@
+[console_scripts]
+exploration_and_patrol = my_turtlebot3_app.exploration_and_patrol:main
+navigation_goals = my_turtlebot3_app.navigation_goals:main
+obstacle_avoidance = my_turtlebot3_app.obstacle_avoidance:main
+patrol_waypoints = my_turtlebot3_app.patrol_waypoints:main
+simple_move = my_turtlebot3_app.simple_move:main
+simple_obstacle_avoidance = my_turtlebot3_app.simple_obstacle_avoidance:main

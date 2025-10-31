@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: my_turtlebot3_app
+Version: 0.0.0
+Summary: Custom TurtleBot3 launch files
+Maintainer: root
+Maintainer-email: root@todo.todo
+License: Apache-2.0
+Requires-Dist: setuptools
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary
